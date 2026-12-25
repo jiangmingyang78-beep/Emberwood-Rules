@@ -1,0 +1,222 @@
+[
+  {
+    "repo": "The-Powder-Toy/The-Powder-Toy",
+    "commit": "302ef02aa7712f4da5b6621a82f8249c96b92913",
+    "file": "src/simulation/elements/FIRE.cpp",
+    "lines": [
+      302,
+      309
+    ],
+    "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/blob/302ef02aa7712f4da5b6621a82f8249c96b92913/src/simulation/elements/FIRE.cpp#L302-L309",
+    "sha256": "780c129b3a188d3cfb83b826951ec5e37cf9296291f64d6c2b8a65ffb00c7fc2"
+  },
+  {
+    "repo": "The-Powder-Toy/The-Powder-Toy",
+    "commit": "302ef02aa7712f4da5b6621a82f8249c96b92913",
+    "file": "src/simulation/elements/WATR.cpp",
+    "lines": [
+      38,
+      45
+    ],
+    "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/blob/302ef02aa7712f4da5b6621a82f8249c96b92913/src/simulation/elements/WATR.cpp#L38-L45",
+    "sha256": "9d34127b059230756cf31e584071f72073b57f6beaf1569eb976101056794630"
+  },
+  {
+    "repo": "Anuken/Mindustry",
+    "commit": "40da0047a1b78bd11d384ca5ea82e5722b84e0b5",
+    "file": "core/src/mindustry/entities/Puddles.java",
+    "lines": [
+      116,
+      138
+    ],
+    "url": "https://github.com/Anuken/Mindustry/blob/40da0047a1b78bd11d384ca5ea82e5722b84e0b5/core/src/mindustry/entities/Puddles.java#L116-L138",
+    "sha256": "469b17ba730c56a17c42843084d35da42a64bb1ae72810732e1e92ad8f766c63"
+  },
+  {
+    "repo": "Anuken/Mindustry",
+    "commit": "40da0047a1b78bd11d384ca5ea82e5722b84e0b5",
+    "file": "core/src/mindustry/entities/comp/FireComp.java",
+    "lines": [
+      60,
+      79
+    ],
+    "url": "https://github.com/Anuken/Mindustry/blob/40da0047a1b78bd11d384ca5ea82e5722b84e0b5/core/src/mindustry/entities/comp/FireComp.java#L60-L79",
+    "sha256": "c8246a1bf62fddbcbba445dc3e2a14942dc7844854f755d1432010b096ee6896"
+  },
+  {
+    "repo": "00-Evan/shattered-pixel-dungeon",
+    "commit": "f04c9b092c9ebd8f7b2bb1e23fc67c30a39c3200",
+    "file": "core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/actors/blobs/Blob.java",
+    "lines": [
+      117,
+      136
+    ],
+    "url": "https://github.com/00-Evan/shattered-pixel-dungeon/blob/f04c9b092c9ebd8f7b2bb1e23fc67c30a39c3200/core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/actors/blobs/Blob.java#L117-L136",
+    "sha256": "fe15fbef555cb2295e33230ec34e9f047da75d66643426a5338ce63dc1db50b4"
+  },
+  {
+    "repo": "00-Evan/shattered-pixel-dungeon",
+    "commit": "f04c9b092c9ebd8f7b2bb1e23fc67c30a39c3200",
+    "file": "core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/actors/blobs/Fire.java",
+    "lines": [
+      41,
+      90
+    ],
+    "url": "https://github.com/00-Evan/shattered-pixel-dungeon/blob/f04c9b092c9ebd8f7b2bb1e23fc67c30a39c3200/core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/actors/blobs/Fire.java#L41-L90",
+    "sha256": "0747cf36078868e2d5b7c23dad71a1acc34ef03039854d9e4c9e7b4e46e402c8"
+  },
+  {
+    "repo": "luanti-org/minetest_game",
+    "commit": "2617ea9081882955f16a98bb0298fab656e351eb",
+    "file": "mods/fire/init.lua",
+    "lines": [
+      267,
+      306
+    ],
+    "url": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/fire/init.lua#L267-L306",
+    "sha256": "3727a5b007f75fc27e37ce130a34edd9fd8f321308e71bc99cf9ae12c32ec5fc"
+  },
+  {
+    "repo": "R74nCom/sandboxels",
+    "commit": "e0e986b5299062a02b96d7c63b988f9c2e8f9ece",
+    "file": "index.html",
+    "lines": [
+      14811,
+      14842
+    ],
+    "url": "https://github.com/R74nCom/sandboxels/blob/e0e986b5299062a02b96d7c63b988f9c2e8f9ece/index.html#L14811-L14842",
+    "sha256": "191b6229c29b8a0837d0cf93eaaf6f15363f3349c54e639d0ce4f2bbd863727e"
+  },
+  {
+    "repo": "tmewett/BrogueCE",
+    "commit": "6a28a1e045ffc50e74ed68bbecb75144208bbb42",
+    "file": "src/brogue/Time.c",
+    "lines": [
+      1190,
+      1249
+    ],
+    "url": "https://github.com/tmewett/BrogueCE/blob/6a28a1e045ffc50e74ed68bbecb75144208bbb42/src/brogue/Time.c#L1190-L1249",
+    "sha256": "d7728fb513ba5add58329747fc9fef2f228a6cd546287bf7dadc05ae40ccff0d"
+  },
+  {
+    "repo": "CleverRaven/Cataclysm-DDA",
+    "commit": "c8dcaf5826ff960c757917331dc077e885fd3c36",
+    "file": "src/scent_map.cpp",
+    "lines": [
+      198,
+      245
+    ],
+    "url": "https://github.com/CleverRaven/Cataclysm-DDA/blob/c8dcaf5826ff960c757917331dc077e885fd3c36/src/scent_map.cpp#L198-L245",
+    "sha256": "4323ea4c96c58b9ed8cf98e816b1007cd291565847e716de1d6e5d0301695239"
+  },
+  {
+    "repo": "CleverRaven/Cataclysm-DDA",
+    "commit": "c8dcaf5826ff960c757917331dc077e885fd3c36",
+    "file": "src/field.cpp",
+    "lines": [
+      96,
+      115
+    ],
+    "url": "https://github.com/CleverRaven/Cataclysm-DDA/blob/c8dcaf5826ff960c757917331dc077e885fd3c36/src/field.cpp#L96-L115",
+    "sha256": "e7afbd8761f1dd0559ec24b635827891b9b448dc0a9a9484cf7c33503401c55b"
+  },
+  {
+    "repo": "veloren/veloren",
+    "commit": "7534cf6630c8a670aa5b5e21090ec59cd4479d25",
+    "file": "rtsim/src/lib.rs",
+    "lines": [
+      40,
+      59
+    ],
+    "url": "https://github.com/veloren/veloren/blob/7534cf6630c8a670aa5b5e21090ec59cd4479d25/rtsim/src/lib.rs#L40-L59",
+    "sha256": "b10f236733d737522a7854c5ee46f49bde8decff82846f940e25d74147b70217"
+  },
+  {
+    "repo": "veloren/veloren",
+    "commit": "7534cf6630c8a670aa5b5e21090ec59cd4479d25",
+    "file": "rtsim/src/lib.rs",
+    "lines": [
+      190,
+      211
+    ],
+    "url": "https://github.com/veloren/veloren/blob/7534cf6630c8a670aa5b5e21090ec59cd4479d25/rtsim/src/lib.rs#L190-L211",
+    "sha256": "b10f236733d737522a7854c5ee46f49bde8decff82846f940e25d74147b70217"
+  },
+  {
+    "repo": "Revolutionary-Games/Thrive",
+    "commit": "30161e867840151b90abb8129fb33ac26b6298a8",
+    "file": "src/microbe_stage/systems/ProcessSystem.cs",
+    "lines": [
+      1469,
+      1508
+    ],
+    "url": "https://github.com/Revolutionary-Games/Thrive/blob/30161e867840151b90abb8129fb33ac26b6298a8/src/microbe_stage/systems/ProcessSystem.cs#L1469-L1508",
+    "sha256": "52a74590500e98d44176d376668e63f6320135f8342137d7ef7b8c31322d3454"
+  },
+  {
+    "repo": "Revolutionary-Games/Thrive",
+    "commit": "30161e867840151b90abb8129fb33ac26b6298a8",
+    "file": "src/microbe_stage/systems/ProcessSystem.cs",
+    "lines": [
+      1589,
+      1605
+    ],
+    "url": "https://github.com/Revolutionary-Games/Thrive/blob/30161e867840151b90abb8129fb33ac26b6298a8/src/microbe_stage/systems/ProcessSystem.cs#L1589-L1605",
+    "sha256": "52a74590500e98d44176d376668e63f6320135f8342137d7ef7b8c31322d3454"
+  },
+  {
+    "repo": "OpenRA/OpenRA",
+    "commit": "858393b16c9510b799ed183bdbea8d15aadd420f",
+    "file": "OpenRA.Mods.Common/Traits/World/Locomotor.cs",
+    "lines": [
+      84,
+      103
+    ],
+    "url": "https://github.com/OpenRA/OpenRA/blob/858393b16c9510b799ed183bdbea8d15aadd420f/OpenRA.Mods.Common/Traits/World/Locomotor.cs#L84-L103",
+    "sha256": "4afb22c946f80efd8819de188a16f8c7ea7cda4c1a6b33ac9da9cf77805f3806"
+  },
+  {
+    "repo": "OpenRA/OpenRA",
+    "commit": "858393b16c9510b799ed183bdbea8d15aadd420f",
+    "file": "OpenRA.Mods.Common/Traits/World/Locomotor.cs",
+    "lines": [
+      138,
+      180
+    ],
+    "url": "https://github.com/OpenRA/OpenRA/blob/858393b16c9510b799ed183bdbea8d15aadd420f/OpenRA.Mods.Common/Traits/World/Locomotor.cs#L138-L180",
+    "sha256": "4afb22c946f80efd8819de188a16f8c7ea7cda4c1a6b33ac9da9cf77805f3806"
+  },
+  {
+    "repo": "wesnoth/wesnoth",
+    "commit": "a57a92f81c018871f16e26c1ab1528a42e99abb0",
+    "file": "src/movetype.cpp",
+    "lines": [
+      795,
+      808
+    ],
+    "url": "https://github.com/wesnoth/wesnoth/blob/a57a92f81c018871f16e26c1ab1528a42e99abb0/src/movetype.cpp#L795-L808",
+    "sha256": "47759853303995b6d92f6c3b7e9d31da23436d9c4ec8d08cc22e016fb796eb38"
+  },
+  {
+    "repo": "yairm210/Unciv",
+    "commit": "d7168be161c2d98be4d102d14f852e6ea7d45ab0",
+    "file": "core/src/com/unciv/models/ruleset/unique/UniqueTriggerActivation.kt",
+    "lines": [
+      38,
+      80
+    ],
+    "url": "https://github.com/yairm210/Unciv/blob/d7168be161c2d98be4d102d14f852e6ea7d45ab0/core/src/com/unciv/models/ruleset/unique/UniqueTriggerActivation.kt#L38-L80",
+    "sha256": "52aa2abbdcb46bb298d1a3ced1a7ec839de4bf5c5469dbf55b41fea4aecc3199"
+  },
+  {
+    "repo": "Wargus/stratagus",
+    "commit": "f9e030b2c7d22c5b5289d957d4e8ffb55dff5135",
+    "file": "src/pathfinder/pathfinder.cpp",
+    "lines": [
+      434,
+      475
+    ],
+    "url": "https://github.com/Wargus/stratagus/blob/f9e030b2c7d22c5b5289d957d4e8ffb55dff5135/src/pathfinder/pathfinder.cpp#L434-L475",
+    "sha256": "0f690a50a1e07f2155ba6cac268ccc4cb8f006614774d307d2d8413bdcde8cb7"
+  }
+]
